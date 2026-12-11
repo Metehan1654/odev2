@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hayvan Galerisi</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .galeri-resim {
+            height: 150px !important;
+            width: 100%;
+            object-fit: cover;
+            object-position: center center;
+            border-radius: 0.5rem;
+            cursor: pointer;
+            transition: opacity 0.3s;
+        }
+        .galeri-resim:hover { opacity: 0.8; }
+    </style>
+</head>
+<body class="bg-gray-100 font-sans">
+
+    <nav class="bg-blue-600 text-white p-4 shadow-md">
+        <div class="container mx-auto flex flex-col items-center gap-2">
+            <h1 class="text-2xl font-bold tracking-wide">🐾 Hayvan Galerisi</h1>
+            <div class="flex gap-4 justify-center flex-wrap text-sm font-semibold">
+                <a href="index.html" class="hover:text-gray-200 no-underline">Ana Sayfa</a>
+                <a href="otomobil.html" class="hover:text-gray-200 no-underline">🚗 Otomobil</a>
+                <a href="cicek.html" class="hover:text-gray-200 no-underline">🌸 Çiçek</a>
+                <a href="spor.html" class="hover:text-gray-200 no-underline">⚽ Spor</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container mx-auto p-6 text-center">
+        <h2 class="text-3xl font-bold mb-6 text-gray-800">Hayvan Galerisi</h2>
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-4">
+            <div>
+                <a href="aslan.jpg" target="_blank"><img src="aslan.jpg" title="Aslan" class="galeri-resim" alt="Aslan"></a>
+                <p class="mt-2"><a href="aslan.html" class="text-blue-600 underline hover:text-blue-800">Aslanlar hakkında bilgiler</a></p>
+            </div>
+            <div>
+                <a href="panda.jpg" target="_blank"><img src="panda.jpg" title="Panda" class="galeri-resim" alt="Panda"></a>
+                <p class="mt-2"><a href="panda.html" class="text-blue-600 underline hover:text-blue-800">Pandalar hakkında bilgiler</a></p>
+            </div>
+            <div>
+                <a href="sibirya.jpg" target="_blank"><img src="sibirya.jpg" title="Sibirya Kurdu" class="galeri-resim" alt="Sibirya Kurdu"></a>
+                <p class="mt-2"><a href="sibirya.html" class="text-blue-600 underline hover:text-blue-800">Sibirya Kurtları hakkında bilgiler</a></p>
+            </div>
+            <div>
+                <a href="tavsan.jpg" target="_blank"><img src="tavsan.jpg" title="Tavşan" class="galeri-resim" alt="Tavşan"></a>
+                <p class="mt-2"><a href="tavsan.html" class="text-blue-600 underline hover:text-blue-800">Tavşanlar hakkında bilgiler</a></p>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

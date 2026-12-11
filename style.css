@@ -1,0 +1,135 @@
+@charset "utf-8";
+
+body {
+    background-color: #ffffff;
+    color: #111111;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 20px;
+}
+
+h1, h2 {
+    color: #111111;
+}
+
+p {
+    color: #111111;
+    text-align: center;
+}
+
+.sayfa-baslik-gizli {
+    display: none;
+}
+
+.menu-alan {
+    margin-bottom: 20px;
+}
+
+.menu-link {
+    display: inline-block;
+    padding: 8px 12px;
+    margin: 4px;
+    border: 1px solid #999999;
+    background-color: #f4f4f4;
+    text-decoration: underline;
+}
+
+a:link {
+    color: #1565c0;
+    text-decoration: underline;
+}
+
+a:visited {
+    color: #0d47a1;
+    text-decoration: underline;
+}
+
+a:hover {
+    color: #003c8f;
+    text-decoration: underline;
+}
+
+a:active {
+    color: #1976d2;
+    text-decoration: underline;
+}
+
+.grid a.ana-kart-otomobil,
+.grid a.ana-kart-otomobil:link,
+.grid a.ana-kart-otomobil:visited,
+.grid a.ana-kart-otomobil:hover,
+.grid a.ana-kart-otomobil:active {
+    color: #2563eb;
+    text-decoration: none;
+}
+
+.grid a.ana-kart-hayvan,
+.grid a.ana-kart-hayvan:link,
+.grid a.ana-kart-hayvan:visited,
+.grid a.ana-kart-hayvan:hover,
+.grid a.ana-kart-hayvan:active {
+    color: #16a34a;
+    text-decoration: none;
+}
+
+.grid a.ana-kart-cicek,
+.grid a.ana-kart-cicek:link,
+.grid a.ana-kart-cicek:visited,
+.grid a.ana-kart-cicek:hover,
+.grid a.ana-kart-cicek:active {
+    color: #db2777;
+    text-decoration: none;
+}
+
+.grid a.ana-kart-spor,
+.grid a.ana-kart-spor:link,
+.grid a.ana-kart-spor:visited,
+.grid a.ana-kart-spor:hover,
+.grid a.ana-kart-spor:active {
+    color: #ea580c;
+    text-decoration: none;
+}
+
+.kutu {
+    background-color: #f4f4f4;
+    color: #111111;
+    border: 1px solid #cccccc;
+    padding: 20px;
+    margin: 15px auto;
+    max-width: 800px;
+}
+
+.galeri-kart {
+    display: inline-block;
+    width: 280px;
+    background-color: #ffffff;
+    color: #111111;
+    border: 1px solid #cccccc;
+    padding: 14px;
+    margin: 10px;
+    vertical-align: top;
+}
+
+.galeri-resim {
+    width: 100%;
+    max-width: 260px;
+    height: auto;
+    border: 1px solid #999999;
+    margin-bottom: 8px;
+}
+
+.detay-resim {
+    width: 100%;
+    max-width: 520px;
+    height: auto;
+    border: 1px solid #999999;
+    margin-bottom: 12px;
+}
+
+.aciklama-metin {
+    color: #111111;
+    text-align: center;
+    line-height: 1.6;
+}
+
+#mesaj
